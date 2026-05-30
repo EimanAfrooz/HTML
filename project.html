@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+        margin: 0%;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+body{
+    background-color: white;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+.card{
+    background-color: rgb(217, 243, 242);
+    height: 180px;
+    border: 2px solid;
+    box-shadow: 5px 5px 10px gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+ .card:hover{
+    transform: translateY(-5px);
+ } 
+/* different color */
+.card:nth-child(1):active{
+    background-color: aqua;
+}
+.card:nth-child(2):active{
+    background-color: rgb(50, 100, 192);
+}
+.card:nth-child(3):active{
+    background-color: rgb(142, 27, 196);
+}
+
+.card:nth-child(4):active{
+    background-color: rgb(153, 18, 92);
+}
+
+.card:nth-child(5):active{
+    background-color: rgb(155, 57, 130);
+}
+.card:nth-child(6):active{
+    background-color: rgb(44, 182, 17);
+}
+
+.card:nth-child(7):active{
+    background-color: rgb(198, 201, 12);
+}
+.card:nth-child(8):active{
+    background-color: rgb(204, 153, 13);
+}
+.card:nth-child(9):active{
+    background-color: rgb(150, 43, 16);
+}
+
+.card:nth-child(10):active{
+    background-color: rgb(218, 175, 59);
+}
+.card:nth-child(11):active{
+    background-color: rgb(151, 22, 134);
+}
+.card:nth-child(12):active{
+    background-color: rgb(58, 79, 170);
+}
+
+
+
+
+
+.Name{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+
+}
+
+.language{
+    font-size: 36px;
+    color: blueviolet;
+}
+@media(max-width :900px){
+    .container{
+        grid-template-columns: 2,1fr;
+    }
+}
+@media(max-width:600px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+
+</head>
+<body>
+    <h1> Frontend And Backend Programming Language And Their Inventor</h1>
+    <div class="container">
+  <div class="card ">
+    <div class="name"><b>Guido Van Rossum </b> </div>
+     <br>
+ <div class="Language"> Python</div>
+  </div>
+
+
+<div class="card ">
+    <div class="name"><b>Yukihiro Matsumoto </b></div>
+    <br>
+ <div class="Language"> Ruby</div>
+  </div>
+
+<div class="card ">
+    <div class="name"><b> Dennis ritchie</b> </div>
+    <br>
+ <div class="Language"> C</div>
+  </div>
+
+
+<div class="card ">
+    <div class="name"><b>Rasmus lerdorf</b> </div>
+    <br>
+ <div class="Language"> PhP</div>
+  </div>
+
+
+<div class="card ">
+    <div class="name"> <b>Bjarne stroustrup</b></div>
+    <br>
+ <div class="Language"> C++</div>
+  </div>
+
+<div class="card ">
+    <div class="name"><b>Brendan Eich </b></div>
+    <br>
+ <div class="Language"> JavaScript</div>
+  </div>
+
+<div class="card ">
+    <div class="name"><b>Graydon hoare</b> </div>
+    <br>
+ <div class="Language">Rust </div>
+  </div>
+
+
+<div class="card ">
+    <div class="name"><b>Jetbrains</b> </div>
+    <br>
+ <div class="Language"> Kotlin</div>
+  </div>
+
+
+<div class="card ">
+    <div class="name"><b> Tim Berners-Lee</b> </div>
+    <br>
+ <div class="Language"> hTML</div>
+  </div>
+<div class="card ">
+    <div class="name"><b>Hakon Wium Lie</b> </div>
+    <br>
+ <div class="Language"> CSS</div>
+  </div>
+  
+<div class="card ">
+    <div class="name"><b>Anders Hejlsberg</b> </div>
+    <br>
+ <div class="Language"> Type Script</div>
+  </div>
+
+<div class="card ">
+    <div class="name"><b> Google</b> </div>
+    <br>
+ <div class="Language"> Dart</div>
+  </div>
+
+
+
+    </div>
+
+</body>
+</html>
